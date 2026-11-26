@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+.env
+server/.data
+server/uploads/*
+!server/uploads/.gitkeep
+
+# iCloud Desktop sync conflict copies
+* 2
+* 2.*
